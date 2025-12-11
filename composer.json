@@ -18,9 +18,9 @@
         "php": "~8.2",
         "ext-dom": "*",
         "ext-mbstring": "*",
-        "phpunit/php-timer": "~7.0",
-        "sebastian/cli-parser": "~3.0",
-        "sebastian/version": "~5.0",
+        "phpunit/php-timer": "~7.0|~8.0",
+        "sebastian/cli-parser": "~3.0|~4.0",
+        "sebastian/version": "~5.0|~6.0",
         "symfony/finder": "~6.4|~7.0"
     },
 
